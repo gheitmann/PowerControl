@@ -121,6 +121,8 @@ namespace PowerControl
                         LockWorkStation();
                         break;
                 }
+                GUIPropertyManager.SetProperty("#PowerControl.LastAction", selected);
+                GUIPropertyManager.SetProperty("#PowerControl.Status", selected + " executed.");
                 statusLabel.Label = selected + " executed.";
             }
             catch (Exception error)
