@@ -1,0 +1,399 @@
+{
+  "name": "PowerControl",
+  "id": "e2a7c4d9-6b1f-4c83-a5d0-9f3e1b7c2a64",
+  "version": [
+    1,
+    0,
+    2,
+    0
+  ],
+  "author": "Backdrop project",
+  "homepage": "https://github.com/gheitmann/PowerControl",
+  "forum_page": "https://github.com/gheitmann/PowerControl",
+  "description": "Sleep, hibernate, shutdown, restart, log off or lock the computer.",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "dist/PowerControl.dll",
+      "dest": "%Plugins%\\Windows\\PowerControl.dll"
+    },
+    {
+      "local": "Skins/Apollo/PowerControl.xml",
+      "dest": "%Skin%\\Apollo\\PowerControl.xml"
+    },
+    {
+      "local": "Skins/Backdrop/PowerControl.xml",
+      "dest": "%Skin%\\Backdrop\\PowerControl.xml"
+    },
+    {
+      "local": "Skins/Titan/PowerControl.xml",
+      "dest": "%Skin%\\Titan\\PowerControl.xml"
+    },
+    {
+      "local": "Skins/Generic/PowerControl.xml",
+      "dest": "%Skin%\\[DEFAULT]\\PowerControl.xml",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\PowerControl_panel.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\PowerControl_focus.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/PowerControl.xml",
+      "dest": "%Skin%\\aMPed\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\aMPed\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\aMPed\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/PowerControl.xml",
+      "dest": "%Skin%\\Ares\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Ares\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/PowerControl.xml",
+      "dest": "%Skin%\\Athena\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Athena\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Athena\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/PowerControl.xml",
+      "dest": "%Skin%\\Avallanche\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Avallanche\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/PowerControl.xml",
+      "dest": "%Skin%\\Avalon\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Avalon\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/PowerControl.xml",
+      "dest": "%Skin%\\Black & White 1080\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/PowerControl.xml",
+      "dest": "%Skin%\\Black Glass\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Black Glass\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Black Glass\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/PowerControl.xml",
+      "dest": "%Skin%\\CLR\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\CLR\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\CLR\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/PowerControl.xml",
+      "dest": "%Skin%\\DefaultWideHD\\PowerControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/PowerControl.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/PowerControl.xml",
+      "dest": "%Skin%\\Frames\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Frames\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Frames\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/PowerControl.xml",
+      "dest": "%Skin%\\LCARS\\PowerControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\LCARS\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\LCARS\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/PowerControl.xml",
+      "dest": "%Skin%\\Maya\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Maya\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Maya\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/PowerControl.xml",
+      "dest": "%Skin%\\MayaHD\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\MayaHD\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\MayaHD\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/PowerControl.xml",
+      "dest": "%Skin%\\mustayaluca\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/PowerControl.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\PowerControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/PowerControl.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\PowerControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/PowerControl.xml",
+      "dest": "%Skin%\\Reflex\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Reflex\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Reflex\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/PowerControl.xml",
+      "dest": "%Skin%\\StreamedMP\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/PowerControl.xml",
+      "dest": "%Skin%\\TITANIUS\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/PowerControl.xml",
+      "dest": "%Skin%\\Xface\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Xface\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Xface\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/PowerControl.xml",
+      "dest": "%Skin%\\XFactor\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\XFactor\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\XFactor\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/PowerControl.xml",
+      "dest": "%Skin%\\Xtreme\\PowerControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/PowerControl_panel.png",
+      "dest": "%Skin%\\Xtreme\\Media\\PowerControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/PowerControl_focus.png",
+      "dest": "%Skin%\\Xtreme\\Media\\PowerControl_focus.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}

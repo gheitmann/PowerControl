@@ -8,8 +8,9 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\PowerControl.dll` to `<MediaPortal>\plugins\windows\PowerControl.dll`.
-3. The MPE1 installs skin files for DefaultWideHD, Backdrop, Titan, Apollo and
-   PureVisionHD plus a generic fallback for every other installed skin.
+3. The MPE1 installs skin files for Backdrop, Titan and Apollo, per-skin
+   layouts for all 26 selectable 1.39 skins, and a generic fallback for every
+   other installed skin.
 4. Enable **PowerControl** in the MediaPortal plugins list.
 
 ## Keys
